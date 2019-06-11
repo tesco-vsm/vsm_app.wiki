@@ -23,6 +23,10 @@ Edit/Add relevant files and code, stage them, commit the changes with a small bu
 
 `git commit -m "descriptive commit msg"` _(to commit all staged files)_
 
+`git commit --amend` _(to combine the last commit with currently staged files or change last commit message)_
+
+**Note: Do not amend public commits**
+
 Once Finished with the work on the local branch, one ends up with several commits out of which some may be small/irrelevant commits. So several commits can be squashed into a single commit before pushing it to the remote branch. Do squashing only if necessary and confident as this changes commit history.
 
 For squashing last 3 commits into one.
